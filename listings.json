@@ -1,7 +1,10 @@
 [
   {
-    "listing": "/projects/index.html",
-    "items": []
+    "listing": "/publications/index.html",
+    "items": [
+      "/publications/20230222-evaluating-stakeholder.html",
+      "/publications/20210810-shortterm-traffic-prediction.html"
+    ]
   },
   {
     "listing": "/plan/index.html",
@@ -10,10 +13,9 @@
     ]
   },
   {
-    "listing": "/publications/index.html",
+    "listing": "/projects/index.html",
     "items": [
-      "/publications/20230222-evaluating-stakeholder.html",
-      "/publications/20210810-shortterm-traffic-prediction.html"
+      "/projects/20261212-egt-potential-games.html"
     ]
   }
 ]

@@ -1,45 +1,45 @@
 [
   {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Projects",
+    "objectID": "projects/20261212-egt-potential-games.html",
+    "href": "projects/20261212-egt-potential-games.html",
+    "title": "From mixed strategies to potential games: a study deck",
     "section": "",
-    "text": "No matching items"
+    "text": "I built this deck to learn mixed strategies and population dynamics, and I share it as a study text. It retells Tadelis (2013), Game Theory: An Introduction, chapter 6, and Sandholm (2015), “Population games and deterministic evolutionary dynamics”, Handbook of Game Theory vol. 4, chapter 13, sections 13.1 to 13.6. It assumes Tadelis chapters 1 to 5: normal-form games, dominance and IESDS, best responses and beliefs, rationalizability, and pure-strategy Nash equilibrium. Each unit follows SQ3R: a survey of the unit, questions, the teaching slides, recall questions with hidden answers, and a one-page review.\nClick inside the deck, then move with the arrow keys or the space bar. Derivations reveal one step per click. Open the deck in a new tab."
   },
   {
-    "objectID": "publications/20210810-shortterm-traffic-prediction.html",
-    "href": "publications/20210810-shortterm-traffic-prediction.html",
-    "title": "Short-term Traffic Prediction Using Statistical Time Series Analysis. A Study Case of National Route 31, Hiroshima, Japan",
-    "section": "",
-    "text": "Road traffic possesses a dynamic and anticipatory nature. Previous medium-long interval macro traffic models that require complex data are becoming irrelevant for dealing with the stochastic nature of traffic. Thus, short-term prediction approach come as a solution to model the dynamic and continuity of traffic. This research is structured to formulate short-term traffic flow prediction model alternatives, in which the best-performing model will be used to predict traffic flow at a downstream point on the National Route 31 arterial road, Kure City, Hiroshima, Japan. The models will utilize statistical time series analysis approach, consisted of ARIMA method and Dynamic Regression method. The modeling process resulted in 2 alternative ARIMA models and 10 alternative Dynamic Regression models."
+    "objectID": "projects/20261212-egt-potential-games.html#units",
+    "href": "projects/20261212-egt-potential-games.html#units",
+    "title": "From mixed strategies to potential games: a study deck",
+    "section": "Units",
+    "text": "Units\n\n\n\nUnit\nCovers\nSlides\n\n\n\n\nU0 Mixed strategies\nTadelis 6.1 to 6.4\n4 to 32\n\n\nU1 Population games\n§13.1 to 13.2\n33 to 63\n\n\nU2 Protocols and mean dynamics\n§13.3\n64 to 94\n\n\nU3 Dynamics and incentives\n§13.4\n95 to 108\n\n\nU4 Families of dynamics\n§13.5\n109 to 142\n\n\nU5 Potential games\n§13.6.1 to 13.6.3\n143 to 174\n\n\nU6 Equilibrium and stability\n§13.6.4 to 13.6.6\n175 to 202\n\n\nClose\ncumulative review, sources\n203 to 205"
   },
   {
-    "objectID": "publications/20210810-shortterm-traffic-prediction.html#abstract",
-    "href": "publications/20210810-shortterm-traffic-prediction.html#abstract",
-    "title": "Short-term Traffic Prediction Using Statistical Time Series Analysis. A Study Case of National Route 31, Hiroshima, Japan",
-    "section": "",
-    "text": "Road traffic possesses a dynamic and anticipatory nature. Previous medium-long interval macro traffic models that require complex data are becoming irrelevant for dealing with the stochastic nature of traffic. Thus, short-term prediction approach come as a solution to model the dynamic and continuity of traffic. This research is structured to formulate short-term traffic flow prediction model alternatives, in which the best-performing model will be used to predict traffic flow at a downstream point on the National Route 31 arterial road, Kure City, Hiroshima, Japan. The models will utilize statistical time series analysis approach, consisted of ARIMA method and Dynamic Regression method. The modeling process resulted in 2 alternative ARIMA models and 10 alternative Dynamic Regression models."
+    "objectID": "projects/20261212-egt-potential-games.html#code",
+    "href": "projects/20261212-egt-potential-games.html#code",
+    "title": "From mixed strategies to potential games: a study deck",
+    "section": "Code",
+    "text": "Code\nAn R script computes the paths and the numbers the slides quote: egt_potential.R. It writes its results to egt_potential_output.txt in sections labelled A to L. A slide that cites “R output E” points to section E, and “R output K8” points to item K8 inside section K."
   },
   {
-    "objectID": "publications/20230222-evaluating-stakeholder.html",
-    "href": "publications/20230222-evaluating-stakeholder.html",
-    "title": "Evaluating stakeholder structure and private actor involvement on the distribution of relief goods considering a partly centralised decision",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Rizqi Ramadhan",
     "section": "",
-    "text": "Publication"
+    "text": "Hi! My name is Rama and I am a PhD student under the supervision of Chikaraishi Sensei at the Urban and Transportation Planning Lab (UTPL) of Hiroshima University.\nMy research focuses on the travel behavior of households having dual caregiving responsibilities. I am passionate about understanding how to capture trips that derived from other person’s needs and how caregiving roles influence travel patterns.\nI am excited to share my research progress and projects on this website, and I welcome any feedback or collaboration opportunities."
   },
   {
-    "objectID": "publications/20230222-evaluating-stakeholder.html#links",
-    "href": "publications/20230222-evaluating-stakeholder.html#links",
-    "title": "Evaluating stakeholder structure and private actor involvement on the distribution of relief goods considering a partly centralised decision",
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Publications",
     "section": "",
-    "text": "Publication"
+    "text": "Evaluating stakeholder structure and private actor involvement on the distribution of relief goods considering a partly centralised decision\n\n\n\njournal article\n\ndisaster management\n\nhumanitarian logistics\n\n\n\nThis paper proposes a model to evaluate various stakeholder structures with no single centralised decision-maker for distributing relief goods.\n\n\n\n\n\nFeb 22, 2023\n\n\n\n\n\n\n\nShort-term Traffic Prediction Using Statistical Time Series Analysis. A Study Case of National Route 31, Hiroshima, Japan\n\n\n\nthesis\n\ntime series analysis\n\n\n\nThis paper proposes ARIMA and Dynamic Regression models for short-term traffic prediction using data from loop detectors.\n\n\n\n\n\nAug 10, 2021\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "publications/20230222-evaluating-stakeholder.html#abstract",
-    "href": "publications/20230222-evaluating-stakeholder.html#abstract",
-    "title": "Evaluating stakeholder structure and private actor involvement on the distribution of relief goods considering a partly centralised decision",
-    "section": "Abstract",
-    "text": "Abstract\nRelief distribution involves numerous stakeholders with various roles and different structures regarding stakeholders’ coordination. This paper proposes a model to evaluate various stakeholder structures for distributing relief goods. Unlike previous research, this model evaluates the coordination structure, assuming no single centralised decision-maker exists. The proposed model is developed based on the decomposition-based framework, assuming a partly centralised decision. The proposed model also integrates road network restoration into the model by capturing the disrupted road network. The role of the private sector is elaborated by exploring the impact of private business involvement in food-related distribution and road network restoration. The proposed model is applied to an actual case, namely the Palu earthquake and tsunami in 2018. We found that the multifocal structure performs better in distributing relief goods. Furthermore, the involvement of the private sector succeeds in minimising the unsatisfied demand."
+    "objectID": "plan/index.html",
+    "href": "plan/index.html",
+    "title": "Research Plan",
+    "section": "",
+    "text": "Two-Year Research Plan, August 2026 to July 2028\n\n\n\nresearch plan\n\nPhD\n\nsocial interactions\n\nnetwork models\n\n\n\nThe full PhD roadmap from August 2026 to the August 2028 defense: biweekly detail through December 2026, quarterly spine thereafter, covering network-generation methods, Stage 1/2 estimation, Paper 1 writing, a research visit window, Paper 2, and dissertation compilation.\n\n\n\n\n\nAug 6, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "plan/research_plan.html",
@@ -112,24 +112,45 @@
     "text": "Research visits and overseas internship\nSuggestions from the supervisor are genuinely welcome on either list below, the domestic visit targets or the overseas internship host: neither is meant to be closed.\n\nDomestic laboratory visits\nIndependently of the conference targets above, shorter, lower-stakes visits to other laboratories for feedback are worth keeping open as options, presented in English:\n\nThe University of Tokyo, Giancarlos Sensei’s laboratory\nKochi University of Technology, Urban Network Design Laboratory\nOther Japanese universities, to be identified\n\n\n\nOverseas research internship\nA research internship of two to three months at a university outside Japan is a further objective, following the precedent of a labmate’s own stay abroad earlier in 2026. The target window is left open between October to December 2027 and January to March 2028; the later option overlaps the dissertation-drafting quarter and would require that quarter’s work to be pulled forward if chosen. Typical lead time for host agreement and funding is six to twelve months, so the host search begins well ahead of either window.\nThree kinds of host group are being considered, at the level of institution rather than individual, since no host has yet been contacted:\n\nNetwork inference and computational social science, at institutions with strong programmes inferring social structure from mobility or proximity data, such as the Technical University of Denmark and Northeastern University’s Network Science Institute.\nEconometrics of social interactions and network formation, at institutions working on models where the network itself is estimated rather than assumed known, such as National Taiwan University and Monash University.\nTransport and choice modelling, at institutions with an established travel-behaviour and discrete-choice research group, such as the National University of Singapore, the University of Washington, and the Choice Modelling Centre at the University of Leeds.\n\nThe selection criterion is that the host should strengthen a part of the framework that is harder to strengthen from Hiroshima alone.\nA separate note carries the fuller candidate shortlist with named researchers and reasoning, since it names people who have not yet been approached."
   },
   {
-    "objectID": "plan/index.html",
-    "href": "plan/index.html",
-    "title": "Research Plan",
+    "objectID": "publications/20230222-evaluating-stakeholder.html",
+    "href": "publications/20230222-evaluating-stakeholder.html",
+    "title": "Evaluating stakeholder structure and private actor involvement on the distribution of relief goods considering a partly centralised decision",
     "section": "",
-    "text": "Two-Year Research Plan, August 2026 to July 2028\n\n\n\nresearch plan\n\nPhD\n\nsocial interactions\n\nnetwork models\n\n\n\nThe full PhD roadmap from August 2026 to the August 2028 defense: biweekly detail through December 2026, quarterly spine thereafter, covering network-generation methods, Stage 1/2 estimation, Paper 1 writing, a research visit window, Paper 2, and dissertation compilation.\n\n\n\n\n\nAug 6, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Publication"
   },
   {
-    "objectID": "publications/index.html",
-    "href": "publications/index.html",
-    "title": "Publications",
+    "objectID": "publications/20230222-evaluating-stakeholder.html#links",
+    "href": "publications/20230222-evaluating-stakeholder.html#links",
+    "title": "Evaluating stakeholder structure and private actor involvement on the distribution of relief goods considering a partly centralised decision",
     "section": "",
-    "text": "Evaluating stakeholder structure and private actor involvement on the distribution of relief goods considering a partly centralised decision\n\n\n\njournal article\n\ndisaster management\n\nhumanitarian logistics\n\n\n\nThis paper proposes a model to evaluate various stakeholder structures with no single centralised decision-maker for distributing relief goods.\n\n\n\n\n\nFeb 22, 2023\n\n\n\n\n\n\n\nShort-term Traffic Prediction Using Statistical Time Series Analysis. A Study Case of National Route 31, Hiroshima, Japan\n\n\n\nthesis\n\ntime series analysis\n\n\n\nThis paper proposes ARIMA and Dynamic Regression models for short-term traffic prediction using data from loop detectors.\n\n\n\n\n\nAug 10, 2021\n\n\n\n\n\nNo matching items"
+    "text": "Publication"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Rizqi Ramadhan",
+    "objectID": "publications/20230222-evaluating-stakeholder.html#abstract",
+    "href": "publications/20230222-evaluating-stakeholder.html#abstract",
+    "title": "Evaluating stakeholder structure and private actor involvement on the distribution of relief goods considering a partly centralised decision",
+    "section": "Abstract",
+    "text": "Abstract\nRelief distribution involves numerous stakeholders with various roles and different structures regarding stakeholders’ coordination. This paper proposes a model to evaluate various stakeholder structures for distributing relief goods. Unlike previous research, this model evaluates the coordination structure, assuming no single centralised decision-maker exists. The proposed model is developed based on the decomposition-based framework, assuming a partly centralised decision. The proposed model also integrates road network restoration into the model by capturing the disrupted road network. The role of the private sector is elaborated by exploring the impact of private business involvement in food-related distribution and road network restoration. The proposed model is applied to an actual case, namely the Palu earthquake and tsunami in 2018. We found that the multifocal structure performs better in distributing relief goods. Furthermore, the involvement of the private sector succeeds in minimising the unsatisfied demand."
+  },
+  {
+    "objectID": "publications/20210810-shortterm-traffic-prediction.html",
+    "href": "publications/20210810-shortterm-traffic-prediction.html",
+    "title": "Short-term Traffic Prediction Using Statistical Time Series Analysis. A Study Case of National Route 31, Hiroshima, Japan",
     "section": "",
-    "text": "Hi! My name is Rama and I am a PhD student under the supervision of Chikaraishi Sensei at the Urban and Transportation Planning Lab (UTPL) of Hiroshima University.\nMy research focuses on the travel behavior of households having dual caregiving responsibilities. I am passionate about understanding how to capture trips that derived from other person’s needs and how caregiving roles influence travel patterns.\nI am excited to share my research progress and projects on this website, and I welcome any feedback or collaboration opportunities."
+    "text": "Road traffic possesses a dynamic and anticipatory nature. Previous medium-long interval macro traffic models that require complex data are becoming irrelevant for dealing with the stochastic nature of traffic. Thus, short-term prediction approach come as a solution to model the dynamic and continuity of traffic. This research is structured to formulate short-term traffic flow prediction model alternatives, in which the best-performing model will be used to predict traffic flow at a downstream point on the National Route 31 arterial road, Kure City, Hiroshima, Japan. The models will utilize statistical time series analysis approach, consisted of ARIMA method and Dynamic Regression method. The modeling process resulted in 2 alternative ARIMA models and 10 alternative Dynamic Regression models."
+  },
+  {
+    "objectID": "publications/20210810-shortterm-traffic-prediction.html#abstract",
+    "href": "publications/20210810-shortterm-traffic-prediction.html#abstract",
+    "title": "Short-term Traffic Prediction Using Statistical Time Series Analysis. A Study Case of National Route 31, Hiroshima, Japan",
+    "section": "",
+    "text": "Road traffic possesses a dynamic and anticipatory nature. Previous medium-long interval macro traffic models that require complex data are becoming irrelevant for dealing with the stochastic nature of traffic. Thus, short-term prediction approach come as a solution to model the dynamic and continuity of traffic. This research is structured to formulate short-term traffic flow prediction model alternatives, in which the best-performing model will be used to predict traffic flow at a downstream point on the National Route 31 arterial road, Kure City, Hiroshima, Japan. The models will utilize statistical time series analysis approach, consisted of ARIMA method and Dynamic Regression method. The modeling process resulted in 2 alternative ARIMA models and 10 alternative Dynamic Regression models."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "From mixed strategies to potential games: a study deck\n\n\n\ngame theory\n\nevolutionary dynamics\n\nstudy deck\n\n\n\nA Slidev study deck on Tadelis (2013) chapter 6 and Sandholm (2015), Handbook of Game Theory chapter 13, sections 13.1 to 13.6, for a reader who knows pure-strategy Nash equilibrium.\n\n\n\n\n\nDec 12, 2026\n\n\n\n\n\nNo matching items"
   }
 ]
