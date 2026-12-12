@@ -2,23 +2,16 @@
   {
     "objectID": "projects/20261212-egt-potential-games.html",
     "href": "projects/20261212-egt-potential-games.html",
-    "title": "From mixed strategies to potential games: a study deck",
+    "title": "Potential games: a talk on Handbook chapter 13, sections 13.6.1 to 13.6.3",
     "section": "",
-    "text": "I built this deck to learn mixed strategies and population dynamics, and I share it as a study text. It retells Tadelis (2013), Game Theory: An Introduction, chapter 6, and Sandholm (2015), “Population games and deterministic evolutionary dynamics”, Handbook of Game Theory vol. 4, chapter 13, sections 13.1 to 13.6. It assumes Tadelis chapters 1 to 5: normal-form games, dominance and IESDS, best responses and beliefs, rationalizability, and pure-strategy Nash equilibrium. Each unit follows SQ3R: a survey of the unit, questions, the teaching slides, recall questions with hidden answers, and a one-page review.\nClick inside the deck, then move with the arrow keys or the space bar. Derivations reveal one step per click. Open the deck in a new tab."
+    "text": "I gave this talk at a study camp on evolutionary game theory on 13 December 2026. It covers Sandholm (2015), “Population games and deterministic evolutionary dynamics”, Handbook of Game Theory vol. 4, chapter 13, sections 13.6.1 to 13.6.3: full population games, the definition of a potential game, Lemma 13.1, and the common-interest and congestion examples with marginal cost tolls. The running example is a two-route commute. The talk assumes population games and recalls positive correlation and Nash stationarity before it uses them.\nClick inside the deck, then move with the arrow keys or the space bar. Derivations reveal one step per click. Open the deck in a new tab."
   },
   {
-    "objectID": "projects/20261212-egt-potential-games.html#units",
-    "href": "projects/20261212-egt-potential-games.html#units",
-    "title": "From mixed strategies to potential games: a study deck",
-    "section": "Units",
-    "text": "Units\n\n\n\nUnit\nCovers\nSlides\n\n\n\n\nU0 Mixed strategies\nTadelis 6.1 to 6.4\n4 to 32\n\n\nU1 Population games\n§13.1 to 13.2\n33 to 63\n\n\nU2 Protocols and mean dynamics\n§13.3\n64 to 94\n\n\nU3 Dynamics and incentives\n§13.4\n95 to 108\n\n\nU4 Families of dynamics\n§13.5\n109 to 142\n\n\nU5 Potential games\n§13.6.1 to 13.6.3\n143 to 174\n\n\nU6 Equilibrium and stability\n§13.6.4 to 13.6.6\n175 to 202\n\n\nClose\ncumulative review, sources\n203 to 205"
-  },
-  {
-    "objectID": "projects/20261212-egt-potential-games.html#code",
-    "href": "projects/20261212-egt-potential-games.html#code",
-    "title": "From mixed strategies to potential games: a study deck",
-    "section": "Code",
-    "text": "Code\nAn R script computes the paths and the numbers the slides quote: egt_potential.R. It writes its results to egt_potential_output.txt in sections labelled A to L. A slide that cites “R output E” points to section E, and “R output K8” points to item K8 inside section K."
+    "objectID": "projects/20261212-egt-potential-games.html#parts",
+    "href": "projects/20261212-egt-potential-games.html#parts",
+    "title": "Potential games: a talk on Handbook chapter 13, sections 13.6.1 to 13.6.3",
+    "section": "Parts",
+    "text": "Parts\n\n\n\n\n\n\n\n\nPart\nCovers\nSlides\n\n\n\n\nSetup\nagenda, the two-route commute, PC and NS\n2 to 6\n\n\n13.6.1 Full games\npartial derivatives, the Jacobian, full population games\n7 to 10\n\n\n13.6.2 Potential games\ndefinition, symmetry test, chain rule, Lemma 13.1\n11 to 17\n\n\n13.6.3 Examples\nareas, product rule, common interests, congestion, price of anarchy, tolls\n18 to 27\n\n\nClose\nsummary\n28"
   },
   {
     "objectID": "index.html",
@@ -151,6 +144,6 @@
     "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "From mixed strategies to potential games: a study deck\n\n\n\ngame theory\n\nevolutionary dynamics\n\nstudy deck\n\n\n\nA Slidev study deck on Tadelis (2013) chapter 6 and Sandholm (2015), Handbook of Game Theory chapter 13, sections 13.1 to 13.6, for a reader who knows pure-strategy Nash equilibrium.\n\n\n\n\n\nDec 12, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Potential games: a talk on Handbook chapter 13, sections 13.6.1 to 13.6.3\n\n\n\ngame theory\n\nevolutionary dynamics\n\nstudy deck\n\n\n\nA Slidev talk on potential games from Sandholm (2015), Handbook of Game Theory chapter 13, sections 13.6.1 to 13.6.3, given at a study camp on evolutionary game theory.\n\n\n\n\n\nDec 13, 2026\n\n\n\n\n\nNo matching items"
   }
 ]
