@@ -51,6 +51,10 @@ Pushing to `main` triggers `.github/workflows/publish.yml`, which renders with *
 
 The weekly progress reports (`meetings/`) left this repo on 2026-11-26. They show unpublished research and GPS-derived networks of real employees, and this repo is public. They now live in the private repo `rizqrama/lab-meetings` (local folder `~/01_phd/lab-meetings`), served at https://rama-lab-meetings.pages.dev/ behind a shared login. The report conventions, the Slidev deck recipe and the login-gate notes sit in that repo's CLAUDE.md. Do not recreate `meetings/` here. The navbar item "Weekly Progress (members)" links to the gated site. Reports published before the move remain readable in this repo's git history.
 
+## Teaching decks in projects/
+
+A study deck sits under `projects/YYYYMMDD-<topic>-deck/` as a built Slidev app, committed as output, with a sibling `.qmd` landing page that embeds it in an iframe and lists the folder under `resources:`. The source and the rebuild commands live in `~/01_phd/teaching_decks/<paper>/README.md`, section "Publish". Build with `--base ./` and `routerMode: hash`: GitHub Pages has no SPA fallback, and Quarto's resource copy breaks root-absolute `url(/...)` paths inside the deck's CSS.
+
 ## Authoring gotchas that break the render (both have bitten this repo)
 
 - **Fenced divs must start at column 0.** A single leading space before `:::` (open *or* close) stops Pandoc parsing it as a div — the `:::` then leaks into the page as literal text and CI logs `WARNING ... The following string was found in the document: :::`. Nesting is fine (tabset-in-tabset); indentation is not.
