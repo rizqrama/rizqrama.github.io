@@ -1,8 +1,8 @@
 ---
-title: "From mixed strategies to potential games: a study deck"
-date: 2026-12-12
+title: "Potential games: a talk on Handbook chapter 13, sections 13.6.1 to 13.6.3"
+date: 2026-12-13
 author: Rizqi Ramadhan
-description: "A Slidev study deck on Tadelis (2013) chapter 6 and Sandholm (2015), Handbook of Game Theory chapter 13, sections 13.1 to 13.6, for a reader who knows pure-strategy Nash equilibrium."
+description: "A Slidev talk on potential games from Sandholm (2015), Handbook of Game Theory chapter 13, sections 13.6.1 to 13.6.3, given at a study camp on evolutionary game theory."
 categories:
   - game theory
   - evolutionary dynamics
@@ -12,31 +12,24 @@ resources:
 toc: false
 ---
 
-I built this deck to learn mixed strategies and population dynamics, and I share it as a study text. It retells Tadelis (2013), *Game Theory: An Introduction*, chapter 6, and Sandholm (2015), "Population games and deterministic evolutionary dynamics", *Handbook of Game Theory* vol. 4, chapter 13, sections 13.1 to 13.6. It assumes Tadelis chapters 1 to 5: normal-form games, dominance and IESDS, best responses and beliefs, rationalizability, and pure-strategy Nash equilibrium. Each unit follows SQ3R: a survey of the unit, questions, the teaching slides, recall questions with hidden answers, and a one-page review.
+I gave this talk at a study camp on evolutionary game theory on 13 December 2026. It covers Sandholm (2015), "Population games and deterministic evolutionary dynamics", *Handbook of Game Theory* vol. 4, chapter 13, sections 13.6.1 to 13.6.3: full population games, the definition of a potential game, Lemma 13.1, and the common-interest and congestion examples with marginal cost tolls. The running example is a two-route commute. The talk assumes population games and recalls positive correlation and Nash stationarity before it uses them.
 
 ::: {.column-page}
 
 <div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 1rem;">
-<iframe src="20261212-egt-deck/" title="Study deck: from mixed strategies to potential games" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allowfullscreen loading="lazy"></iframe>
+<iframe src="20261212-egt-deck/" title="Talk: potential games" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allowfullscreen loading="lazy"></iframe>
 </div>
 
 :::
 
 Click inside the deck, then move with the arrow keys or the space bar. Derivations reveal one step per click. [Open the deck in a new tab](20261212-egt-deck/){target="_blank"}.
 
-## Units
+## Parts
 
-| Unit | Covers | Slides |
+| Part | Covers | Slides |
 |---|---|---|
-| U0 Mixed strategies | Tadelis 6.1 to 6.4 | 4 to 32 |
-| U1 Population games | §13.1 to 13.2 | 33 to 63 |
-| U2 Protocols and mean dynamics | §13.3 | 64 to 94 |
-| U3 Dynamics and incentives | §13.4 | 95 to 108 |
-| U4 Families of dynamics | §13.5 | 109 to 142 |
-| U5 Potential games | §13.6.1 to 13.6.3 | 143 to 174 |
-| U6 Equilibrium and stability | §13.6.4 to 13.6.6 | 175 to 202 |
-| Close | cumulative review, sources | 203 to 205 |
-
-## Code
-
-An R script computes the paths and the numbers the slides quote: [egt_potential.R](20261212-egt-deck/egt_potential.R). It writes its results to [egt_potential_output.txt](20261212-egt-deck/egt_potential_output.txt) in sections labelled A to L. A slide that cites "R output E" points to section E, and "R output K8" points to item K8 inside section K.
+| Setup | agenda, the two-route commute, PC and NS | 2 to 6 |
+| 13.6.1 Full games | partial derivatives, the Jacobian, full population games | 7 to 10 |
+| 13.6.2 Potential games | definition, symmetry test, chain rule, Lemma 13.1 | 11 to 17 |
+| 13.6.3 Examples | areas, product rule, common interests, congestion, price of anarchy, tolls | 18 to 27 |
+| Close | summary | 28 |
