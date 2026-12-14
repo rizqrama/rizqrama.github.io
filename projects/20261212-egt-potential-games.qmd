@@ -12,7 +12,7 @@ resources:
 toc: false
 ---
 
-I gave this talk at a study camp on evolutionary game theory on 13 December 2026. It covers Sandholm (2015), "Population games and deterministic evolutionary dynamics", *Handbook of Game Theory* vol. 4, chapter 13, sections 13.6.1 to 13.6.3: full population games, the definition of a potential game, Lemma 13.1, and the common-interest and congestion examples with marginal cost tolls. The running example is a two-route commute. The talk assumes population games and recalls positive correlation and Nash stationarity before it uses them.
+I gave this talk at a study camp on evolutionary game theory on 13 December 2026. It covers Sandholm (2015), "Population games and deterministic evolutionary dynamics", *Handbook of Game Theory* vol. 4, chapter 13, sections 13.6.1 to 13.6.3: full population games, the definition of a potential game, Lemma 13.1, and the common-interest and congestion examples with marginal cost tolls. The running example is a two-route commute. The talk assumes population games and recalls positive correlation and Nash stationarity before it uses them. On 14 December I added three survey slides on where potential games sit in game theory and why convergence to Nash equilibrium matters, and moved the math tools to an appendix.
 
 ::: {.column-page}
 
@@ -28,8 +28,9 @@ Click inside the deck, then move with the arrow keys or the space bar. Derivatio
 
 | Part | Covers | Slides |
 |---|---|---|
-| Setup | agenda, the two-route commute, PC and NS | 2 to 6 |
-| 13.6.1 Full games | partial derivatives, the Jacobian, full population games | 7 to 10 |
-| 13.6.2 Potential games | definition, symmetry test, chain rule, Lemma 13.1 | 11 to 17 |
-| 13.6.3 Examples | areas, product rule, common interests, congestion, price of anarchy, tolls | 18 to 27 |
+| Setup | where potential games sit, why convergence matters, the commute, PC and NS | 2 to 12 |
+| 13.6.1 Full games | full population games | 13 |
+| 13.6.2 Potential games | definition, symmetry test, Lemma 13.1 | 14 to 19 |
+| 13.6.3 Examples | common interests, congestion, price of anarchy, tolls | 20 to 27 |
 | Close | summary | 28 |
+| Appendix | partial derivatives, Jacobian, mixed partials, chain rule, areas, product rule | 29 to 34 |
