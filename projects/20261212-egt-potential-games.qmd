@@ -12,7 +12,7 @@ resources:
 toc: false
 ---
 
-I gave this talk at a study camp on evolutionary game theory on 13 December 2026. It covers Sandholm (2015), "Population games and deterministic evolutionary dynamics", *Handbook of Game Theory* vol. 4, chapter 13, sections 13.6.1 to 13.6.3: full population games, the definition of a potential game, Lemma 13.1, and the common-interest and congestion examples with marginal cost tolls. The running example is a two-route commute. The talk assumes population games and recalls positive correlation and Nash stationarity before it uses them. On 14 December I added slides on where potential games sit in game theory and why convergence to Nash equilibrium matters, and moved the math tools to an appendix. Later that day I put the six questions in order, added two slides on what a potential is and why it carries that name, and rewrote the text in plainer words.
+I gave this talk at a study camp on evolutionary game theory on 13 December 2026. It covers Sandholm (2015), "Population games and deterministic evolutionary dynamics", *Handbook of Game Theory* vol. 4, chapter 13, sections 13.6.1 to 13.6.3: full population games, the definition of a potential game, Lemma 13.1, and the common-interest and congestion examples with marginal cost tolls. The running example is a two-route commute. The talk assumes population games and recalls positive correlation and Nash stationarity before it uses them. On 14 December I added slides on where potential games sit in game theory and why convergence to Nash equilibrium matters, and moved the math tools to an appendix. Later that day I put the six questions in order, added slides on what a potential is and why it carries that name, with two animations, and rewrote the text in plainer words.
 
 ::: {.column-page}
 
@@ -28,10 +28,10 @@ Click inside the deck, then move with the arrow keys or the space bar. Derivatio
 
 | Part | Covers | Slides |
 |---|---|---|
-| Setup | the commute, what a potential is, where the name comes from | 2 to 6 |
-| Motivation | where potential games sit, why convergence matters, PC and NS | 7 to 14 |
-| 13.6.1 Full games | full population games | 15 |
-| 13.6.2 Definition | definition, symmetry test, Lemma 13.1 | 16 to 21 |
-| 13.6.3 Examples | common interests, congestion, price of anarchy, tolls | 22 to 29 |
-| Close | summary | 30 |
-| Appendix | partial derivatives, Jacobian, mixed partials, chain rule, areas, product rule | 31 to 36 |
+| Setup | the commute, what a potential is, where the name comes from, the loop rule | 2 to 7 |
+| Motivation | where potential games sit, why convergence matters, PC and NS | 8 to 15 |
+| 13.6.1 Full games | full population games | 16 |
+| 13.6.2 Definition | definition, symmetry test, Lemma 13.1 | 17 to 22 |
+| 13.6.3 Examples | common interests, congestion, price of anarchy, tolls | 23 to 30 |
+| Close | summary | 31 |
+| Appendix | partial derivatives, Jacobian, mixed partials, chain rule, areas, product rule | 32 to 37 |
