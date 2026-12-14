@@ -12,7 +12,7 @@ resources:
 toc: false
 ---
 
-I gave this talk at a study camp on evolutionary game theory on 13 December 2026. It covers Sandholm (2015), "Population games and deterministic evolutionary dynamics", *Handbook of Game Theory* vol. 4, chapter 13, sections 13.6.1 to 13.6.3: full population games, the definition of a potential game, Lemma 13.1, and the common-interest and congestion examples with marginal cost tolls. The running example is a two-route commute. The talk assumes population games and recalls positive correlation and Nash stationarity before it uses them. On 14 December I added three survey slides on where potential games sit in game theory and why convergence to Nash equilibrium matters, and moved the math tools to an appendix.
+I gave this talk at a study camp on evolutionary game theory on 13 December 2026. It covers Sandholm (2015), "Population games and deterministic evolutionary dynamics", *Handbook of Game Theory* vol. 4, chapter 13, sections 13.6.1 to 13.6.3: full population games, the definition of a potential game, Lemma 13.1, and the common-interest and congestion examples with marginal cost tolls. The running example is a two-route commute. The talk assumes population games and recalls positive correlation and Nash stationarity before it uses them. On 14 December I added slides on where potential games sit in game theory and why convergence to Nash equilibrium matters, and moved the math tools to an appendix.
 
 ::: {.column-page}
 
