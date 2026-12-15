@@ -7,15 +7,15 @@
     ]
   },
   {
-    "listing": "/plan/index.html",
-    "items": [
-      "/plan/research_plan.html"
-    ]
-  },
-  {
     "listing": "/projects/index.html",
     "items": [
       "/projects/20261212-egt-potential-games.html"
+    ]
+  },
+  {
+    "listing": "/plan/index.html",
+    "items": [
+      "/plan/research_plan.html"
     ]
   }
 ]
